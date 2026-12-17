@@ -1,0 +1,113 @@
+{
+  "mieu_id": "MIEU-PEO/Li-001",
+  "sample_id": "PEO-LiTFSI-20-1/Li_ref31",
+  "material_composition": {
+    "polymer": {
+      "raw": "PEO 600K",
+      "normalized": "poly(ethylene oxide)",
+      "Mw_raw": "600 K"
+    },
+    "salt": {
+      "raw": "LiTFSI",
+      "normalized": "lithium bis(trifluoromethanesulfonyl)imide"
+    },
+    "ratio": {
+      "raw": "EO:Li = 20:1",
+      "EO_to_Li": 20
+    }
+  },
+  "counter_material": {
+    "raw": "Li metal",
+    "route": "deposited in situ"
+  },
+  "processing_history": [
+    {
+      "step": 1,
+      "event": "preparation",
+      "atmosphere": "Ar glovebox"
+    },
+    {
+      "step": 2,
+      "event": "thermal treatment",
+      "temperature": "75 °C",
+      "duration": "overnight"
+    },
+    {
+      "step": 3,
+      "event": "hot pressing",
+      "temperature": "90 °C",
+      "force": "75 kN",
+      "duration": "5 min"
+    }
+  ],
+  "operating_conditions": {
+    "temperature": {
+      "raw": "60 °C",
+      "normalized": {
+        "value": 333.15,
+        "unit": "K"
+      }
+    },
+    "plating": {
+      "method": "electron-flood-gun",
+      "current": "10 µA",
+      "voltage": "-21 V",
+      "duration": "224 s"
+    }
+  },
+  "interphase_state": {
+    "stage": "formation",
+    "label": "first Li plating; early SEI formation"
+  },
+  "characterization": {
+    "method": "ToF-SIMS",
+    "mode": "time-resolved",
+    "polarity": "negative",
+    "sample": "membrane at 60 °C"
+  },
+  "observation": {
+    "type": "qualitative trend",
+    "value": "O-, F- and LiS- fragment signals increased rapidly after plating"
+  },
+  "interpretation": {
+    "text": "candidate PEO or TFSI- degradation products",
+    "status": "author",
+    "links_to": "observation"
+  },
+  "uncertainty": [
+    {
+      "type": "fragment-assignment ambiguity"
+    },
+    {
+      "type": "beam effects"
+    },
+    {
+      "type": "residual-water contribution"
+    },
+    {
+      "type": "chamber-S contribution"
+    }
+  ],
+  "provenance": {
+    "reference": "Weintraut T, et al. Adv. Mater. Interfaces 2025;12(23):e00392",
+    "doi": "10.1002/admi.202500392",
+    "field_anchors": {
+      "pagination": "article pages e00392 (n of 11)",
+      "material_composition": "p. 10, Sect. 4, Materials and Sample Preparation; ToF- and Orbitrap-SIMS",
+      "counter_material": "p. 2, Sect. 2.1; p. 10, Sect. 4, ToF- and Orbitrap-SIMS",
+      "processing_history": "p. 10, Sect. 4, Materials and Sample Preparation",
+      "operating_conditions": "p. 10, Sect. 4, ToF- and Orbitrap-SIMS",
+      "interphase_state": "p. 2, Sect. 2.1; p. 3, Fig. 2a (first plating step)",
+      "characterization": "p. 10, Sect. 4, ToF- and Orbitrap-SIMS; p. 3, Fig. 2a",
+      "observation": "p. 2, Sect. 2.1; p. 3, Fig. 2a",
+      "interpretation": "p. 2, Sect. 2.1",
+      "uncertainty": {
+        "fragment-assignment ambiguity": "p. 2, Sect. 2.1; p. 5",
+        "beam effects": "p. 2, Sect. 2.1; p. 5",
+        "residual-water contribution": "p. 2, Sect. 2.1",
+        "chamber-S contribution": "p. 2, Sect. 2.1"
+      }
+    },
+    "record_version": "1.0"
+  }
+}
